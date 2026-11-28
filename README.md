@@ -90,4 +90,3 @@ A project focused on organizing family documents and exploring smarter document 
 
 ---
 
-✨ *Learning, building, experimenting, and improving — one project at a time.*
