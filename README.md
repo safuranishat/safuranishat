@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 Exploring tech through projects, hackathons, and hands-on learning—turning ideas into practical solutions.<br><br>B.Tech in Computer Science & Engineering student.<br><br>Interested in Data Analytics, AI Projects, Hackathons, Problem Solving, Software Development, Coding, and App Development.<br><br> Always curious to explore new technologies, build things, and learn by doing.
 
 
